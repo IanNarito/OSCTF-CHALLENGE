@@ -1,0 +1,3 @@
+[2025-11-05 00:00:00] DEBUG: Application debug enabled.
+[2025-11-05 00:00:01] DEBUG: Loaded secrets: DEBUG_FLAG=OSCTF{hard_debuglog_flag_2025}
+[2025-11-05 00:00:02] INFO: System ready.

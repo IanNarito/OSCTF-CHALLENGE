@@ -1,0 +1,6 @@
+# robots.txt
+User-agent: *
+Disallow: /admin/
+Disallow: /phpmyadmin/
+# EASY FLAG 2 (robots.txt)
+# OSCTF{easy_robots_flag_2025}

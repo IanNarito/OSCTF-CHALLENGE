@@ -1,0 +1,7 @@
+<?php
+// accidental backup of config file
+$db_user = "root";
+$db_pass = "rootpass";
+$internal_token = "INTERNAL_TOKEN_12345";
+$flag_secret = "OSCTF{hard_configbak_flag_2025}";
+?>
